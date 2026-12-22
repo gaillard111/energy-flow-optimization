@@ -68,6 +68,13 @@ energy-flow-optimization/
 > **État au 2026-12-17** : les trois derniers fichiers (`SCS_as_Metric_preprint.md`,
 > `SYSLOG_quorum_2026-06-29.log`, `generate_pdf.py`) sont présents dans la copie de travail mais
 > **pas sur la branche `master` du dépôt public** — un lecteur qui clone ne les trouve pas.
+>
+> **Pourquoi ils n'y sont pas (2026-12-22)** : leur source n'est pas archivée — le journal
+> complet qu'ils annoncent n'a pas été retrouvé, et `generate_pdf.py` lit un fichier
+> `arxiv_preprint.md` absent du dépôt. Ils ne seront pas publiés. En particulier, la trace
+> citée ne décrit pas un réseau de 256 nœuds : le journal de `mttv-snippets` porte **12 lignes,
+> quorum = 3, quatre pairs nommés** ; les 256 nœuds sont un paramètre de la simulation de ce
+> dépôt, pas une mesure de journal.
 
 ---
 
