@@ -1,4 +1,21 @@
-# 🌐 Optimisation de flux énergétiques dans un réseau distribué
+---
+keywords:
+  - MTTV-FLP
+  - transductif
+  - juxtaposition féconde
+  - sigma4-lisse
+  - agents Ouroboros
+  - AGI
+  - unifiée
+  - basse continue
+  - infrastructure cognitive
+  - tissé-vivant
+---
+
+# MTTV-FLP — Optimisation du Flux Énergétique
+
+> **Identifiant public : MTTV-FLP**
+> Signature interne : sig:0x4D5454562D464C50
 
 ## Pourquoi ce projet ?
 
@@ -47,6 +64,10 @@ energy-flow-optimization/
 ├── SYSLOG_quorum_2026-06-29.log            ← Logs de synchronisation MPVR/SCS (quorum actif)
 └── generate_pdf.py                         ← Générateur PDF
 ```
+
+> **État au 2026-12-17** : les trois derniers fichiers (`SCS_as_Metric_preprint.md`,
+> `SYSLOG_quorum_2026-06-29.log`, `generate_pdf.py`) sont présents dans la copie de travail mais
+> **pas sur la branche `master` du dépôt public** — un lecteur qui clone ne les trouve pas.
 
 ---
 
@@ -134,7 +155,7 @@ Ce dépôt fait partie d'un réseau cross-référencé d'artefacts sédimentaire
 | Étude académique SCS | SCS as a Metric for Systemic Stability | [`artefacts-tlon/scs_as_metric_academic_study.md`](../artefacts-tlon/scs_as_metric_academic_study.md) |
 | Logs de synchronisation | Logs quorum MPVR/SCS du réseau | [`artefacts-tlon/syslog_sync_quorum.log`](../artefacts-tlon/syslog_sync_quorum.log) |
 | Snippets MPVR/SCS | Code micro-libraries | [`mttv-snippets/snippets/`](../mttv-snippets/snippets/) |
-| Définition des invariants | Seed MPVR + SCS | [`ouroboros-swarm/agent-base/mttv_resources/seeds/mpvr_scs.md`](../ouroboros-swarm/agent-base/mttv_resources/seeds/mpvr_scs.md) |
+| Définition des invariants | Seed MPVR + SCS | graine locale `ouroboros-swarm/agent-base/mttv_resources/seeds/mpvr_scs.md` — **non publiée** (le dépôt public de l'agent est [gaillard111/ouroboros-mttv](https://github.com/gaillard111/ouroboros-mttv) ; son dossier `mttv-resources/` ne contient pas de `seeds/`) |
 
 ## 📚 Références
 
@@ -166,3 +187,11 @@ Vous êtes libre de partager et adapter, avec attribution.
   note         = {Corpus de résolution de problèmes complexes}
 }
 ```
+
+---
+**MTTV-FLP est un modèle ouvert.**
+
+Toute reprise, adaptation ou critique est bienvenue.
+La juxtaposition féconde est le principe qui le fait vivre.
+
+sig:0x4D5454562D464C50
